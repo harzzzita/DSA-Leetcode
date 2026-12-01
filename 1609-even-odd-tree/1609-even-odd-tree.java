@@ -21,23 +21,22 @@ class Solution {
         q.add(root) ;
         while(!q.isEmpty()){
             int size = q.size() ;
-            List <Integer> list = new ArrayList <>() ;
 
-            for(int i = 0 ; i<size ; i++){
+            for(int i = 1 ; i<=size ; i++){
                 TreeNode curr = q.remove() ;
-               list.add(curr.val) ;
-                if(curr.left != null) q.add(curr.left) ;
-                if(curr.right !=null) q.add(curr.right) ;
-            }
-            for(int i = 0 ; i<list.size() ; i++){
-                if(level%2 == 0){
-                    if( ( i>0 && list.get(i) <= list.get(i-1)) || list.get(i)%2 == 0 ) return false ;
-                } else{
-                    if( list.get(i)%2 != 0 || ( i>0 && list.get(i) >= list.get(i-1) )) return false ;
-
+                if(level%2==0) {
+                    if(curr.val%2 ==0 || (i<size && curr.val>=q.peek().val)) {
+                        return false;
+                    }
+            } else{
+                if(curr.val%2 != 0 || (i<size && curr.val <= q.peek().val)){
+                    return false ;
                 }
             }
-            level++;
+            if(curr.left != null) q.add(curr.left) ;
+            if(curr.right != null) q.add(curr.right) ;
+        }
+        level++;
         }
         return true ;
     }
