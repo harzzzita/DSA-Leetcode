@@ -16,24 +16,24 @@
 class Solution {
     public int countNodes(TreeNode root) {
         if(root == null) return 0 ;
-        int lh = getlh(root.left) ;
-        int rh = getrh(root.right) ;
+        int lh = height(root) ;
+        int rh = rhheight(root) ;
         if(lh == rh) return (2<<lh)-1 ;
         else return countNodes(root.left)+countNodes(root.right)+1 ;
     }
-    public int getlh(TreeNode root){
+    public int height(TreeNode root){
         int count = 0 ;
-        while(root != null){
-            count++ ;
+        while(root.left != null){
             root = root.left ;
+            count++;
         }
-        return count;
+        return count ;
     }
-    public int getrh(TreeNode root){
-        int count = 0 ; 
-        while(root != null){
-            count++ ;
+    public int rhheight(TreeNode root){
+        int count = 0 ;
+       while(root.right != null){
             root = root.right ;
+            count++ ;
         }
         return count ;
     }
