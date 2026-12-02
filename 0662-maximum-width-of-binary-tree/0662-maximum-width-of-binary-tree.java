@@ -15,22 +15,22 @@
  */
 class Solution {
     public int widthOfBinaryTree(TreeNode root) {
-     
-        Queue <TreeNode> q = new LinkedList <>() ;
-        Queue<Long> index = new LinkedList<>() ;
-        if(root == null) return 0 ;
+        Queue<TreeNode> q = new LinkedList <>() ;
+        Queue<Long> index = new LinkedList <>() ;
+        if(root== null) return 0 ;
+        long maxWidth = 0;
         q.add(root) ;
         index.add(0L) ;
-         long maxWidth = 0;
-
         while(!q.isEmpty()){
             int size = q.size() ;
-            long min = index.peek() ;
-            long first = 0 , last = 0 ;
+           long min = index.peek() ;
+           long first = 0 , last = 0 ;
+
             for(int i = 0 ; i<size ; i++){
-                TreeNode curr = q.poll() ;
+                TreeNode curr = q.remove() ;
                 long idx = index.poll()-min ;
-                if(i==0) first = idx ;
+
+                if(i == 0) first = idx ;
                 if(i == size-1) last = idx ;
 
                 if(curr.left != null) {
@@ -43,9 +43,7 @@ class Solution {
                 }
             }
             maxWidth = Math.max(maxWidth , last-first+1) ;
-
         }
-        
-        return  (int) maxWidth ;
+        return (int) maxWidth ;
     }
 }
