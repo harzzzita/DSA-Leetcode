@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/harzzzita/DSA-Leetcode/tree/master/0547-number-of-provinces) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/harzzzita/DSA-Leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1791-find-center-of-star-graph](https://github.com/harzzzita/DSA-Leetcode/tree/master/1791-find-center-of-star-graph) |
 ## Sorting
 |  |
@@ -253,4 +254,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/harzzzita/DSA-Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/harzzzita/DSA-Leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 <!---LeetCode Topics End-->
