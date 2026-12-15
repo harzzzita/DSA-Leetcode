@@ -15,15 +15,15 @@
  */
 class Solution {
     public int diameterOfBinaryTree(TreeNode root) {
-     int diameter [] = new int [1] ;
-     calculate(root , diameter) ;
-     return diameter[0] ;
+        int [] diameter = new int [1] ;
+        helper(root , diameter) ;
+        return diameter[0] ;
     }
-    public int calculate (TreeNode root , int[]diameter){
+    public int helper(TreeNode root , int [] diameter){
         if(root == null) return 0 ;
-        int lh = calculate(root.left, diameter) ;
-        int rh = calculate(root.right , diameter) ;
-        diameter[0] = Math.max(diameter[0] , lh+rh) ;
-        return 1+Math.max(lh , rh) ;
+        int left = helper(root.left , diameter) ;
+        int right = helper(root.right , diameter) ;
+        diameter[0] = Math.max(diameter[0] , left+right) ;
+        return 1 + Math.max(left ,right) ;
     }
 }
