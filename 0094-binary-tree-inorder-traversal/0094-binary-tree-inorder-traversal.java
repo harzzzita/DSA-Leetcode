@@ -15,24 +15,24 @@
  */
 class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
-        List <Integer> inorder = new ArrayList <>() ;
-        Stack <TreeNode> stack = new Stack <>() ;
-        TreeNode node = root ;
+        List<Integer> ans = new ArrayList<>() ;
+        Stack<TreeNode> st = new Stack<>() ;
+        TreeNode curr = root ;
         while(true){
-            if(node != null){
-                stack.push(node) ;
-                node= node.left ;
+            if(curr != null){
+              st.push(curr) ;
+              curr = curr.left ;
             }
-            else{
-                if(stack.empty()){
-                    break;
+            else {
+                if(st.isEmpty()){
+                    break ;
                 }
-                node = stack.pop() ;
-                inorder.add(node.val);
-                node = node.right ;
+                curr = st.pop() ;
+                ans.add(curr.val) ;
+                curr = curr.right ;
             }
+
         }
-        return inorder;
-        
+        return ans ;
     }
 }
