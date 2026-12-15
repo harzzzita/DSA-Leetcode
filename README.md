@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/harzzzita/DSA-Leetcode/tree/master/0078-subsets) |
 | [0222-count-complete-tree-nodes](https://github.com/harzzzita/DSA-Leetcode/tree/master/0222-count-complete-tree-nodes) |
 ## Stack
 |  |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/harzzzita/DSA-Leetcode/tree/master/0018-4sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/harzzzita/DSA-Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0075-sort-colors](https://github.com/harzzzita/DSA-Leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/harzzzita/DSA-Leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/harzzzita/DSA-Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/harzzzita/DSA-Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/harzzzita/DSA-Leetcode/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
@@ -268,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/harzzzita/DSA-Leetcode/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/harzzzita/DSA-Leetcode/tree/master/0113-path-sum-ii) |
 ## Monotonic Stack
 |  |
