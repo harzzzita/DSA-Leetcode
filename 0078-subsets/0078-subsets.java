@@ -1,20 +1,19 @@
 class Solution {
-    public void print(int index , int[]nums, List<Integer> list , List<List<Integer>> result ){
+    public void print (int index , int [] nums , List<Integer>list , List<List<Integer>> ans){
         if(index == nums.length){
-            result.add(new ArrayList<>(list)) ;
+            ans.add(new ArrayList<>(list)) ;
             return ;
         }
-
         list.add(nums[index]) ;
-        print(index+1 , nums , list , result) ;
+        print(index+1 , nums , list , ans) ;
 
         list.remove(list.size()-1) ;
-        print(index+1 , nums , list , result ) ;
-    }
+        print(index+1 , nums , list , ans) ;
 
+    }
     public List<List<Integer>> subsets(int[] nums) {
-       List<List<Integer>> result = new ArrayList <>() ;
-      print(0 , nums , new ArrayList<>() , result) ;
-      return result ;
+        List<List<Integer>> ans = new ArrayList<>() ;
+        print(0 , nums , new ArrayList<>() , ans) ;
+        return ans ;
     }
 }
