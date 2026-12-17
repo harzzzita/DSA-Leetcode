@@ -9,7 +9,7 @@ class Solution {
             return ;
             
         }
-        if(target > 0){
+        if(candidates[index] <= target){
             list.add(candidates[index]) ;
             print(index , candidates , target-candidates[index] , list , result) ;
             list.remove(list.size()-1) ;
