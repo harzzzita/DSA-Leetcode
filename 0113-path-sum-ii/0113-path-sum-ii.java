@@ -15,24 +15,22 @@
  */
 class Solution {
     public List<List<Integer>> pathSum(TreeNode root, int targetSum) {
-        List<List<Integer>> output = new ArrayList<>();
-        List<Integer> currPath = new ArrayList<>();
-        solve(root, 0, targetSum , currPath, output);
-        return output;
-        
+        List<List<Integer>> result = new ArrayList<>() ;
+        output(root , new ArrayList<>() , result , 0 , targetSum) ;
+        return result ;
     }
-    public void solve (TreeNode root , int currSum , int targetSum ,List<Integer> currPath , List<List<Integer>> output){
+    public void output (TreeNode root , List<Integer> list , List<List<Integer>> result , int sum , int targetSum){
         if(root == null) return ;
-        currSum += root.val ;
-        currPath.add(root.val) ;
+        sum += root.val ;
+        list.add(root.val) ;
 
-        if(root.left == null && root.right == null && currSum == targetSum){
-           output.add(new ArrayList<>(currPath)) ;
+        if(root.left == null && root.right == null && sum == targetSum){
+            result.add(new ArrayList<>(list)) ;
         }
+        output(root.left , list, result , sum , targetSum) ;
+        output(root.right , list , result ,sum , targetSum) ;
 
-        solve(root.left , currSum , targetSum , currPath , output) ;
-        solve(root.right , currSum , targetSum , currPath , output) ;
-
-        currPath.remove(currPath.size()-1) ;
+        list.remove(list.size()-1) ;
+        
     }
 }
