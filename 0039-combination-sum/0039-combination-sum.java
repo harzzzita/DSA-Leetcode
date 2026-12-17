@@ -1,24 +1,25 @@
 class Solution {
-    public void findCombination(int index , int [] candidates ,int target , List<Integer> ans , List<List<Integer>> result){
-
+    public void print (int index , int [] candidates , int target , List<Integer> list , List<List<Integer>> result){
         if(index == candidates.length){
-            if(target == 0){
-                result.add(new ArrayList<>(ans)) ;
+            if(target == 0)
+            {
+                result.add(new ArrayList<>(list)) ;
+
             }
             return ;
+            
         }
+        if(target > 0){
+            list.add(candidates[index]) ;
+            print(index , candidates , target-candidates[index] , list , result) ;
+            list.remove(list.size()-1) ;
         
-        if(candidates[index] <= target){
-            ans.add(candidates[index]) ;
-            findCombination(index , candidates , target-candidates[index] ,ans , result ) ;
-            ans.remove(ans.size()-1) ;
         }
-        findCombination(index+1 , candidates , target , ans , result) ;
+        print(index+1 , candidates , target , list , result);
     }
-
     public List<List<Integer>> combinationSum(int[] candidates, int target) {
         List<List<Integer>> result = new ArrayList<>() ;
-        findCombination (0 , candidates , target , new ArrayList<>() , result) ;
+        print(0 , candidates , target , new ArrayList<>() , result) ;
         return result ;
     }
 }
