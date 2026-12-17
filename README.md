@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/harzzzita/DSA-Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0039-combination-sum](https://github.com/harzzzita/DSA-Leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/harzzzita/DSA-Leetcode/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/harzzzita/DSA-Leetcode/tree/master/0051-n-queens) |
 | [0075-sort-colors](https://github.com/harzzzita/DSA-Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/harzzzita/DSA-Leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/harzzzita/DSA-Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -296,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/harzzzita/DSA-Leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/harzzzita/DSA-Leetcode/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/harzzzita/DSA-Leetcode/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/harzzzita/DSA-Leetcode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/harzzzita/DSA-Leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/harzzzita/DSA-Leetcode/tree/master/0090-subsets-ii) |
@@ -313,4 +315,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/harzzzita/DSA-Leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/harzzzita/DSA-Leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
