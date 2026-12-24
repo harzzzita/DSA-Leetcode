@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/harzzzita/DSA-Leetcode/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/harzzzita/DSA-Leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/harzzzita/DSA-Leetcode/tree/master/0513-find-bottom-left-tree-value) |
+| [0542-01-matrix](https://github.com/harzzzita/DSA-Leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/harzzzita/DSA-Leetcode/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/harzzzita/DSA-Leetcode/tree/master/0662-maximum-width-of-binary-tree) |
 | [0695-max-area-of-island](https://github.com/harzzzita/DSA-Leetcode/tree/master/0695-max-area-of-island) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/harzzzita/DSA-Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0542-01-matrix](https://github.com/harzzzita/DSA-Leetcode/tree/master/0542-01-matrix) |
 ## Binary Search
 |  |
 | ------- |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/harzzzita/DSA-Leetcode/tree/master/0216-combination-sum-iii) |
 | [0419-battleships-in-a-board](https://github.com/harzzzita/DSA-Leetcode/tree/master/0419-battleships-in-a-board) |
 | [0485-max-consecutive-ones](https://github.com/harzzzita/DSA-Leetcode/tree/master/0485-max-consecutive-ones) |
+| [0542-01-matrix](https://github.com/harzzzita/DSA-Leetcode/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/harzzzita/DSA-Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0695-max-area-of-island](https://github.com/harzzzita/DSA-Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/harzzzita/DSA-Leetcode/tree/master/0733-flood-fill) |
@@ -311,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/harzzzita/DSA-Leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/harzzzita/DSA-Leetcode/tree/master/0200-number-of-islands) |
 | [0419-battleships-in-a-board](https://github.com/harzzzita/DSA-Leetcode/tree/master/0419-battleships-in-a-board) |
+| [0542-01-matrix](https://github.com/harzzzita/DSA-Leetcode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/harzzzita/DSA-Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/harzzzita/DSA-Leetcode/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/harzzzita/DSA-Leetcode/tree/master/0994-rotting-oranges) |
