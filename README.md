@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/harzzzita/DSA-Leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/harzzzita/DSA-Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1609-even-odd-tree](https://github.com/harzzzita/DSA-Leetcode/tree/master/1609-even-odd-tree) |
+| [1765-map-of-highest-peak](https://github.com/harzzzita/DSA-Leetcode/tree/master/1765-map-of-highest-peak) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/harzzzita/DSA-Leetcode/tree/master/2415-reverse-odd-levels-of-binary-tree) |
 ## Binary Tree
 |  |
@@ -200,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/harzzzita/DSA-Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1441-build-an-array-with-stack-operations](https://github.com/harzzzita/DSA-Leetcode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1695-maximum-erasure-value](https://github.com/harzzzita/DSA-Leetcode/tree/master/1695-maximum-erasure-value) |
+| [1765-map-of-highest-peak](https://github.com/harzzzita/DSA-Leetcode/tree/master/1765-map-of-highest-peak) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/harzzzita/DSA-Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/harzzzita/DSA-Leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Two Pointers
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/harzzzita/DSA-Leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/harzzzita/DSA-Leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/harzzzita/DSA-Leetcode/tree/master/1254-number-of-closed-islands) |
+| [1765-map-of-highest-peak](https://github.com/harzzzita/DSA-Leetcode/tree/master/1765-map-of-highest-peak) |
 ## Backtracking
 |  |
 | ------- |
