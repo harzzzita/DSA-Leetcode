@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/harzzzita/DSA-Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/harzzzita/DSA-Leetcode/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/harzzzita/DSA-Leetcode/tree/master/0785-is-graph-bipartite) |
+| [0934-shortest-bridge](https://github.com/harzzzita/DSA-Leetcode/tree/master/0934-shortest-bridge) |
 | [0994-rotting-oranges](https://github.com/harzzzita/DSA-Leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/harzzzita/DSA-Leetcode/tree/master/1020-number-of-enclaves) |
 | [1162-as-far-from-land-as-possible](https://github.com/harzzzita/DSA-Leetcode/tree/master/1162-as-far-from-land-as-possible) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/harzzzita/DSA-Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/harzzzita/DSA-Leetcode/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/harzzzita/DSA-Leetcode/tree/master/0785-is-graph-bipartite) |
+| [0934-shortest-bridge](https://github.com/harzzzita/DSA-Leetcode/tree/master/0934-shortest-bridge) |
 | [1020-number-of-enclaves](https://github.com/harzzzita/DSA-Leetcode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/harzzzita/DSA-Leetcode/tree/master/1254-number-of-closed-islands) |
 | [2415-reverse-odd-levels-of-binary-tree](https://github.com/harzzzita/DSA-Leetcode/tree/master/2415-reverse-odd-levels-of-binary-tree) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/harzzzita/DSA-Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/harzzzita/DSA-Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/harzzzita/DSA-Leetcode/tree/master/0930-binary-subarrays-with-sum) |
+| [0934-shortest-bridge](https://github.com/harzzzita/DSA-Leetcode/tree/master/0934-shortest-bridge) |
 | [0977-squares-of-a-sorted-array](https://github.com/harzzzita/DSA-Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/harzzzita/DSA-Leetcode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/harzzzita/DSA-Leetcode/tree/master/0997-find-the-town-judge) |
@@ -326,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/harzzzita/DSA-Leetcode/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/harzzzita/DSA-Leetcode/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/harzzzita/DSA-Leetcode/tree/master/0733-flood-fill) |
+| [0934-shortest-bridge](https://github.com/harzzzita/DSA-Leetcode/tree/master/0934-shortest-bridge) |
 | [0994-rotting-oranges](https://github.com/harzzzita/DSA-Leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/harzzzita/DSA-Leetcode/tree/master/1020-number-of-enclaves) |
 | [1162-as-far-from-land-as-possible](https://github.com/harzzzita/DSA-Leetcode/tree/master/1162-as-far-from-land-as-possible) |
