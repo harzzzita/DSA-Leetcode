@@ -252,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1695-maximum-erasure-value](https://github.com/harzzzita/DSA-Leetcode/tree/master/1695-maximum-erasure-value) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/harzzzita/DSA-Leetcode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/harzzzita/DSA-Leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/harzzzita/DSA-Leetcode/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/harzzzita/DSA-Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/harzzzita/DSA-Leetcode/tree/master/0020-valid-parentheses) |
+| [3760-maximum-substrings-with-distinct-start](https://github.com/harzzzita/DSA-Leetcode/tree/master/3760-maximum-substrings-with-distinct-start) |
 ## Bracket Sequences
 |  |
 | ------- |
