@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/harzzzita/DSA-Leetcode/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/harzzzita/DSA-Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0542-01-matrix](https://github.com/harzzzita/DSA-Leetcode/tree/master/0542-01-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/harzzzita/DSA-Leetcode/tree/master/1162-as-far-from-land-as-possible) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/harzzzita/DSA-Leetcode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/harzzzita/DSA-Leetcode/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/harzzzita/DSA-Leetcode/tree/master/0051-n-queens) |
+| [0055-jump-game](https://github.com/harzzzita/DSA-Leetcode/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/harzzzita/DSA-Leetcode/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/harzzzita/DSA-Leetcode/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/harzzzita/DSA-Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
@@ -386,5 +388,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/harzzzita/DSA-Leetcode/tree/master/0055-jump-game) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/harzzzita/DSA-Leetcode/tree/master/2410-maximum-matching-of-players-with-trainers) |
 <!---LeetCode Topics End-->
